@@ -1,12 +1,12 @@
 {
-    "version": "0.41.0",
+    "version": "0.41.1",
     "description": "Pantry",
     "homepage": "https://github.com/chenasraf/pantry-flutter",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chenasraf/pantry-flutter/releases/download/v0.41.0/pantry-0.41.0-windows-x64.zip",
-            "hash": "eb32c775267a9dcccef17ae705df3acccb21a5c2d3eb841c732f6e2c32baf58c"
+            "url": "https://github.com/chenasraf/pantry-flutter/releases/download/v0.41.1/pantry-0.41.1-windows-x64.zip",
+            "hash": "cfa06ebb8fb92d1556c34944e6c1ecbc6a04aed7048a77fccad4b7d2b09ae837"
         }
     },
     "bin": "pantry.exe",
