@@ -1,10 +1,10 @@
 {
     "homepage": "https://www.jetbrains.com/idea/",
     "description": "The Java IDE for Professional Developers by JetBrains",
-    "version": "2026.3.1",
+    "version": "2026.3.2",
     "license": "Apache-2.0",
-    "url": "https://download.jetbrains.com/idea/idea-2026.3.1.win.zip",
-    "hash": "ec31ab5adb4007f945dd85b9de7b994fc1226e5f67e55fc7a3e1fa2dc5cf7a87",
+    "url": "https://download.jetbrains.com/idea/idea-2026.3.2.win.zip",
+    "hash": "0d54c20b2263642db8a39d3fcb3fffed3ad224a7097f4bbf4ec556e46b9a0292",
     "bin": "bin\\idea.bat",
     "architecture": {
         "64bit": {
