@@ -9,5 +9,11 @@
             "hash": "62c8b53b5b4f27814874083a9987b0003f6952ef5a138bb7a72d5d90c557adc2"
         }
     },
-    "bin": "bin\\Tasks.org.exe"
+    "bin": "bin\\Tasks.org.exe",
+    "shortcuts": [
+        [
+            "bin\\Tasks.org.exe",
+            "Tasks.org"
+        ]
+    ]
 }
