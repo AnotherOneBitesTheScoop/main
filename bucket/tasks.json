@@ -1,0 +1,13 @@
+{
+    "version": "15.16.0",
+    "description": "Tasks.org",
+    "homepage": "https://tasks.org/",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://update.tasks.org/tasks-org-15.16.0-windows-amd64.zip",
+            "hash": "À_REMPLACER_PAR_LE_SHA256"
+        }
+    },
+    "bin": "Tasks.exe"
+}
