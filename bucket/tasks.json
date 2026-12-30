@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://update.tasks.org/tasks-org-15.16.0-windows-amd64.zip",
-            "hash": "À_REMPLACER_PAR_LE_SHA256"
+            "hash": "62c8b53b5b4f27814874083a9987b0003f6952ef5a138bb7a72d5d90c557adc2"
         }
     },
     "bin": "Tasks.exe"
